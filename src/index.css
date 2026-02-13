@@ -1,0 +1,184 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Nourish UAE Design System - Community-focused food donation platform
+Inspired by UAE culture, sustainability, and community values
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Core brand colors - warm, trustworthy, community-focused */
+    --background: 42 15% 98%;
+    --foreground: 20 14% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 14% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 14% 12%;
+
+    /* Primary: Updated to #4da362 */
+    --primary: 138 36% 54%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 138 36% 64%;
+    
+    /* Secondary: Warm sand representing UAE heritage */
+    --secondary: 35 25% 88%;
+    --secondary-foreground: 20 14% 12%;
+    --secondary-dark: 35 35% 75%;
+
+    /* Muted: Soft neutral for backgrounds */
+    --muted: 35 15% 94%;
+    --muted-foreground: 20 8% 45%;
+
+    /* Accent: Warm orange for highlights and CTAs */
+    --accent: 25 85% 60%;
+    --accent-foreground: 0 0% 100%;
+    --accent-soft: 25 45% 92%;
+
+    /* Status colors */
+    --success: 138 36% 54%;
+    --success-foreground: 0 0% 100%;
+    --warning: 43 86% 55%;
+    --warning-foreground: 20 14% 12%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* UI elements */
+    --border: 35 15% 88%;
+    --input: 35 15% 88%;
+    --ring: 138 36% 54%;
+
+    /* Gradients for visual appeal */
+    --gradient-primary: linear-gradient(135deg, hsl(138 36% 54%), hsl(138 36% 64%));
+    --gradient-warm: linear-gradient(135deg, hsl(var(--accent)), hsl(25 95% 65%));
+    --gradient-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(var(--muted)));
+    --gradient-hero: linear-gradient(135deg, #4da362 0%, hsl(var(--accent)) 100%);
+ 
+
+    /* Shadows with brand colors */
+    --shadow-soft: 0 4px 20px -4px hsl(138 36% 54% / 0.15);
+    --shadow-glow: 0 0 40px hsl(138 36% 64% / 0.3);
+    --shadow-warm: 0 8px 25px -5px hsl(var(--accent) / 0.2);
+
+    /* Animation variables */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode with warm, community-focused tones */
+    --background: 20 14% 8%;
+    --foreground: 42 15% 95%;
+
+    --card: 20 14% 10%;
+    --card-foreground: 42 15% 95%;
+
+    --popover: 20 14% 10%;
+    --popover-foreground: 42 15% 95%;
+
+    --primary: 138 36% 54%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 138 36% 64%;
+
+    --secondary: 35 15% 18%;
+    --secondary-foreground: 42 15% 95%;
+    --secondary-dark: 35 20% 25%;
+
+    --muted: 20 10% 15%;
+    --muted-foreground: 35 8% 60%;
+
+    --accent: 25 85% 60%;
+    --accent-foreground: 0 0% 100%;
+    --accent-soft: 25 25% 20%;
+
+    --success: 138 36% 54%;
+    --success-foreground: 0 0% 100%;
+    --warning: 43 86% 55%;
+    --warning-foreground: 20 14% 12%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 20 10% 18%;
+    --input: 20 10% 18%;
+    --ring: 138 36% 54%;
+
+    --sidebar-background: 20 14% 8%;
+    --sidebar-foreground: 42 15% 95%;
+    --sidebar-primary: 138 36% 54%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 20 10% 15%;
+    --sidebar-accent-foreground: 42 15% 95%;
+    --sidebar-border: 20 10% 18%;
+    --sidebar-ring: 138 36% 54%;
+  }
+}
+
+/* Custom utility classes for the design system */
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .gradient-warm {
+    background: var(--gradient-warm);
+  }
+  
+  .gradient-subtle {
+    background: var(--gradient-subtle);
+  }
+  
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .shadow-warm {
+    box-shadow: var(--shadow-warm);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
